@@ -1,5 +1,4 @@
 # Concrete architecture (diagram + components)
-**pattern:** “capture-first, interpret-later“.
 **Goals:** analytics clarity, domain fidelity, reproducibility, and safe evolution.
 
 ```mermaid
